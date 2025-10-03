@@ -1,0 +1,17 @@
+/* 让整个页面变成纯白背景 */
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    display: flex;          /* 弹性盒子 */
+    justify-content: center;/* 水平居中 */
+    align-items: center;    /* 垂直居中 */
+}
+
+/* 画布本身不要缩放变形 */
+#catCanvas {
+    display: block;         /* 去掉 inline 缝隙 */
+    width: 1000px;           /* 逻辑尺寸 */
+    height: 400px;
+    box-shadow: 0 0 20px rgba(0,0,0,.05); /* 可选：淡淡阴影 */
+}
